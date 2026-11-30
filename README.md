@@ -125,19 +125,37 @@ O projeto já inclui uma análise de exemplo para o candidato Thomas A. Anderson
 
 Os exemplos presentes nos arquivos são dados fictícios ou de demonstração.
 
-## Estrutura recomendada para novos testes
+## Estrutura do projeto
 
-Para avaliar outros perfis, substitua os PDFs de exemplo e mantenha os nomes ou ajuste os caminhos usados pelo notebook:
+A estrutura atual da raiz do projeto é:
 
 ```text
-projeto/
+proj03-rh/
+├── LLMs para empresas e negócios - Recursos Humanos.ipynb
+├── app03.py
+├── utils_proj03.py
+├── curriculos.json
+├── vagas.csv
 ├── Currículo1.pdf
 ├── Currículo2.pdf
 ├── Currículo3.pdf
-├── vagas.csv
-├── curriculos.json
-└── LLMs para empresas e negócios - Recursos Humanos.ipynb
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
 ```
+
+- `app03.py`: interface web em Streamlit.
+- `utils_proj03.py`: funções compartilhadas de leitura de PDFs, integração com a LLM e persistência dos dados.
+- `LLMs para empresas e negócios - Recursos Humanos.ipynb`: execução principal do estudo e análise dos currículos.
+- `curriculos.json`: resultados estruturados gerados pela aplicação.
+- `vagas.csv`: dados da vaga utilizados pela interface.
+- `Currículo1.pdf`, `Currículo2.pdf` e `Currículo3.pdf`: currículos de exemplo.
+- `package.json` e `package-lock.json`: dependências Node.js usadas para o túnel local `localtunnel`.
+- `.env.example`: modelo da variável de ambiente da chave da Groq.
+
+Os diretórios locais `venv/`, `node_modules/` e `__pycache__/` são ambientes ou caches gerados durante a execução e não representam a organização dos arquivos-fonte do projeto.
 
 ## Cuidados e boas práticas
 

@@ -22,9 +22,11 @@ O fluxo transforma documentos não estruturados em informações reutilizáveis:
 - Jupyter Notebook
 - LangChain
 - Groq
+- Streamlit
 - PyMuPDF
 - Docling
 - Pandas
+- python-dotenv
 
 ## Arquivos do projeto
 
@@ -34,6 +36,8 @@ O fluxo transforma documentos não estruturados em informações reutilizáveis:
 | `Currículo1.pdf`, `Currículo2.pdf`, `Currículo3.pdf` | Currículos de exemplo utilizados no estudo |
 | `vagas.csv` | Dados da vaga usada como referência |
 | `curriculos.json` | Resultado estruturado da análise dos candidatos |
+| `app03.py` | Interface web em Streamlit para enviar e analisar currículos |
+| `utils_proj03.py` | Funções auxiliares de processamento, análise e persistência dos resultados |
 | `.env.example` | Modelo de variável de ambiente para a chave da Groq |
 
 ## Como executar
@@ -55,7 +59,21 @@ Abra o notebook no VS Code ou pelo Jupyter:
 jupyter notebook
 ```
 
-### Opção 2: Google Colab
+### Opção 2: Interface web com Streamlit
+
+Instale as dependências da interface:
+
+```powershell
+python -m pip install streamlit python-dotenv langchain-groq langchain-core docling pandas
+```
+
+Execute a aplicação na raiz do projeto:
+
+```powershell
+streamlit run app03.py
+```
+
+### Opção 3: Google Colab
 
 Envie o notebook, os PDFs e o arquivo `vagas.csv` para o ambiente do Colab. No início do notebook, execute a célula de instalação das dependências e informe sua chave da Groq quando solicitado.
 

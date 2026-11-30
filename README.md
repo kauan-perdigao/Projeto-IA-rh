@@ -133,6 +133,7 @@ Para avaliar outros perfis, substitua os PDFs de exemplo e mantenha os nomes ou 
 projeto/
 ├── Currículo1.pdf
 ├── Currículo2.pdf
+├── Currículo3.pdf
 ├── vagas.csv
 ├── curriculos.json
 └── LLMs para empresas e negócios - Recursos Humanos.ipynb

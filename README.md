@@ -139,7 +139,4 @@ projeto/
 - criar uma interface web para RH;
 - registrar logs de execução e rastreabilidade das decisões;
 - comparar versões de prompts e modelos.
-
-## Autor
-
-Projeto desenvolvido por [kauan-perdigao](https://github.com/kauan-perdigao).
+an-perdigao](https://github.com/kauan-perdigao).

@@ -1,0 +1,53 @@
+{
+  "name": "Thomas A. Anderson",
+  "area": "Desenvolvimento",
+  "summary": "Desenvolvedor full‑stack com 5 anos de experiência em Python, JavaScript e SQL, atuando em projetos de APIs, dashboards e modelos de machine learning. Experiência em metodologias ágeis, cloud (AWS e GCP) e visualização de dados, busca aprofundar conhecimentos em ciência de dados e IA.",
+  "skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "SQL",
+    "React",
+    "Node.js",
+    "Django",
+    "MySQL",
+    "MongoDB",
+    "PostgreSQL",
+    "Git",
+    "Docker",
+    "Jupyter Notebook",
+    "Power BI",
+    "Tableau",
+    "Pandas",
+    "NumPy",
+    "AWS (EC2, S3)",
+    "Google Cloud Platform",
+    "Scrum",
+    "Metodologias Ágeis"
+  ],
+  "education": "Bacharelado em Ciência da Computação pela Universidade de São Paulo (USP), concluído em dezembro de 2022, com TCC focado em otimização de algoritmos de Machine Learning para previsão de demanda no varejo e participação em grupo de pesquisa em IA.",
+  "interview_questions": [
+    "Pode detalhar como foi o processo de implementação dos testes automatizados que reduziram bugs em produção em 30% na TechSolutions Brasil?",
+    "Quais foram os maiores desafios ao desenvolver o modelo de recomendação para e‑commerce e como você mediu o aumento de 18% nas conversões?",
+    "Como você costuma organizar o versionamento e a entrega contínua (CI/CD) das aplicações que desenvolve, especialmente em ambientes multi‑cloud (AWS e GCP)?"
+  ],
+  "strengths": [
+    "Domínio sólido das linguagens e frameworks exigidos (Python, JavaScript, SQL, React, Node.js, Django).",
+    "Experiência comprovada em desenvolvimento de APIs e integração de sistemas.",
+    "Conhecimento avançado em cloud (AWS) e familiaridade com GCP, alinhado ao requisito de serviços de nuvem.",
+    "Histórico de trabalho em equipes ágeis (Scrum) e boas práticas de versionamento com Git.",
+    "Certificações relevantes (AWS Certified Developer, Scrum Master, Google Data Analytics).",
+    "Experiência adicional em visualização de dados (Power BI, Tableau) e análise de dados, que pode agregar valor ao time."
+  ],
+  "areas_for_development": [
+    "Experiência prática limitada com pipelines de CI/CD e ferramentas específicas de deploy automatizado.",
+    "Participação em projetos open source ou portfólio público não mencionado explicitamente.",
+    "Profundidade no uso de Google Cloud Platform ainda não demonstrada em projetos concretos."
+  ],
+  "important_considerations": [
+    "Verificar disponibilidade para iniciar o programa de Pós‑Graduação em Ciência de Dados, caso isso impacte a carga horária na empresa.",
+    "Confirmar se possui documentação de projetos (código‑fonte, documentação) que possa ser revisada como portfólio técnico.",
+    "Avaliar a capacidade de conciliar demandas de desenvolvimento full‑stack com atividades de análise de dados e modelagem de ML."
+  ],
+  "final_recommendations": "Thomas apresenta forte aderência ao perfil da vaga de Desenvolvedor(a) Full Stack, especialmente nas tecnologias core e na experiência ágil. Recomenda‑se avançar para entrevista técnica, focando em aprofundar detalhes sobre CI/CD, portfólio de código e disponibilidade para conciliar a pós‑graduação. Caso a entrevista revele boas práticas de entrega contínua, ele pode ser considerado para contratação imediata."
+}

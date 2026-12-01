@@ -2,7 +2,7 @@
   {
     "name": "Thomas A. Anderson",
     "area": "Desenvolvimento",
-    "summary": "Desenvolvedor Full‑Stack com 5 anos de experiência em Python, JavaScript e SQL, atuando em APIs, aplicações web e análise de dados. Possui certificações AWS e Scrum, experiência em cloud (AWS, GCP) e habilidades em visualização (Power BI, Tableau). Busca aprofundar conhecimentos em ciência de dados, mas demonstra forte capacidade de entrega em projetos ágeis e orientados a dados.",
+    "summary": "Desenvolvedor Full‑Stack com 5 anos de experiência em Python, JavaScript e SQL, atuando em APIs, aplicações web e análise de dados. Possui certificações AWS e Scrum, experiência em cloud (AWS, GCP) e forte background em projetos de machine learning e visualização de dados, buscando aprofundar conhecimentos em ciência de dados.",
     "skills": [
       "Python",
       "Java",
@@ -18,49 +18,47 @@
       "Docker",
       "Jupyter Notebook",
       "Power BI",
-      "AWS (EC2, S3)",
-      "Google Cloud Platform",
+      "Tableau",
       "Pandas",
       "NumPy",
-      "Tableau",
+      "AWS (EC2, S3)",
+      "Google Cloud Platform",
       "Scrum",
-      "Metodologias Ágeis"
+      "Metodologias Ágeis",
+      "Desenvolvimento de APIs",
+      "Testes automatizados"
     ],
-    "education": "Bacharelado em Ciência da Computação pela Universidade de São Paulo (USP), concluído em Dez/2022, com TCC focado em otimização de algoritmos de Machine Learning para previsão de demanda no varejo e participação em grupo de pesquisa em IA.",
+    "education": "Bacharelado em Ciência da Computação pela Universidade de São Paulo (USP), concluído em Dez/2022, com TCC focado em otimização de algoritmos de machine learning para previsão de demanda no varejo e participação em grupo de pesquisa em IA.",
     "interview_questions": [
-      "Você pode detalhar o processo de implementação dos testes automatizados que reduziram em 30% os bugs em produção? Quais ferramentas e métricas foram usadas?",
-      "Como foi sua experiência ao integrar APIs em Python e Node.js com serviços de nuvem (AWS/GCP) e quais desafios encontrou?",
-      "Fale sobre o modelo de Machine Learning desenvolvido para o sistema de recomendação de e‑commerce: quais algoritmos utilizou, como avaliou a performance e qual foi o impacto nos indicadores de negócio.",
-      "Como você equilibra suas atividades de desenvolvimento full‑stack com o interesse em ciência de dados e a pós‑graduação que pretende fazer?",
-      "Pode nos contar sobre sua participação em projetos ágeis (Scrum) e como contribuiu para a colaboração entre times multidisciplinares?"
+      "Você pode detalhar o modelo de machine learning desenvolvido para o sistema de recomendação de e‑commerce e os principais desafios enfrentados?",
+      "Como você estrutura e mantém testes automatizados em projetos full‑stack, e que impacto isso trouxe na qualidade do código?",
+      "Descreva sua experiência com integração de serviços em nuvem (AWS e GCP) e como garante a escalabilidade e segurança das APIs que desenvolve.",
+      "Qual foi sua contribuição em ambientes Scrum e como você lida com comunicação e colaboração entre times multidisciplinares?"
     ],
     "strengths": [
-      "Experiência prática em desenvolvimento full‑stack (React, Django, Node.js) e criação de APIs.",
-      "Conhecimento sólido em bancos de dados relacionais e NoSQL.",
-      "Certificações relevantes (AWS Certified Developer, Scrum Master, Google Data Analytics).",
-      "Histórico de entrega de projetos com resultados mensuráveis (redução de bugs, aumento de conversões).",
-      "Habilidade em análise de dados e visualização (Power BI, Tableau, Pandas).",
-      "Atuação em ambientes ágeis e colaboração em equipes multidisciplinares."
+      "Domínio sólido das tecnologias exigidas pela vaga (Python, JavaScript, SQL, React, Node.js, Django).",
+      "Experiência prática com cloud (AWS, GCP) e implantação de aplicações em ambientes escaláveis.",
+      "Histórico comprovado de redução de bugs (30%) e ganho de eficiência (15h/mes) por meio de testes automatizados e automação de relatórios.",
+      "Certificações relevantes (AWS Certified Developer – Associate, Scrum Master Certified).",
+      "Perfil colaborativo, com atuação em times ágeis e experiência de voluntariado como instrutor de programação."
     ],
     "areas_for_development": [
-      "Ainda em posição júnior; pode precisar de mais experiência em arquitetura de sistemas complexos.",
-      "Profundidade em técnicas avançadas de Machine Learning ainda limitada ao projeto de TCC.",
-      "Experiência de liderança ou mentoria de times ainda não demonstrada.",
-      "Necessidade de validar disponibilidade para conciliar a pós‑graduação com as demandas da vaga."
+      "Profundidade em arquitetura de sistemas de grande escala ainda em desenvolvimento, visto que a experiência mais recente é como engenheiro júnior.",
+      "Experiência limitada em projetos open source ou portfólio público que demonstre código revisado por terceiros.",
+      "Necessidade de aprofundar conhecimentos avançados em visualização de dados (Power BI/Tableau) para atender ao diferencial da vaga."
     ],
     "important_considerations": [
-      "Verificar o comprometimento com a pós‑graduação em Ciência de Dados e como isso impactará a carga horária.",
-      "Confirmar nível de proficiência em inglês avançado para documentação e comunicação com times globais.",
-      "Checar portfólio ou repositórios de código para avaliar qualidade e boas práticas de desenvolvimento.",
-      "Avaliar expectativas salariais em relação ao nível júnior e possíveis planos de desenvolvimento interno."
+      "Verificar disponibilidade para iniciar o pós‑graduação em Ciência de Dados, garantindo que não conflite com a carga horária da posição.",
+      "Confirmar nível de proficiência em inglês avançado (TOEFL 92) para comunicação com possíveis stakeholders internacionais.",
+      "Checar se possui exemplos de código ou repositórios que possam ser avaliados durante o processo seletivo."
     ],
-    "final_recommendations": "Candidato apresenta forte alinhamento técnico com a vaga de Desenvolvedor(a) Full Stack, especialmente nas tecnologias exigidas (Python, JavaScript, SQL, React, Node.js, Django, AWS/GCP). Recomenda‑se avançar para entrevista técnica, focando em validar experiência em arquitetura de APIs, capacidade de conciliar estudos avançados e disponibilidade para projetos de longo prazo.",
+    "final_recommendations": "Candidato apresenta forte aderência ao perfil da vaga de Desenvolvedor Full Stack, com competências técnicas alinhadas e certificações que reforçam sua capacidade. Recomenda‑se avançar para entrevista técnica e, se necessário, solicitar demonstração de projetos ou repositórios para validar a profundidade das habilidades.",
     "score": 8.7
   },
   {
     "name": "Ana Clara Santos",
     "area": "Desenvolvimento",
-    "summary": "Desenvolvedora com 4 anos de experiência em soluções web full‑stack, atuando com React, Node.js, Django e Java, além de forte prática em DevOps (Docker, Kubernetes, AWS). Busca aprofundar conhecimentos em tecnologias emergentes e integrar boas práticas de UX/UI em sistemas escaláveis.",
+    "summary": "Desenvolvedora Full Stack com 4 anos de experiência em soluções web, liderando projetos de React, Spring Boot e Django, com forte atuação em DevOps (Docker, Kubernetes, AWS) e foco em boas práticas de UX/UI e código escalável.",
     "skills": [
       "React",
       "Vue.js",
@@ -70,95 +68,107 @@
       "Java (Spring Boot)",
       "Python (Django)",
       "PostgreSQL",
-      "SQL",
       "Firebase",
       "Redis",
       "Docker",
       "Kubernetes",
       "AWS (Lambda, RDS)",
       "Jenkins",
-      "Git",
-      "CI/CD (GitHub Actions)",
       "Jest",
       "Cypress",
       "Selenium",
       "Figma",
-      "Postman"
+      "Postman",
+      "VS Code",
+      "GitHub Actions"
     ],
-    "education": "Bacharelado em Sistemas de Informação pela PUC‑Rio (2017‑2021) com bolsa de iniciação científica em desenvolvimento ágil; Curso Técnico em Informática (FAETEC, 2014‑2016).",
+    "education": "Bacharelado em Sistemas de Informação pela Pontifícia Universidade Católica do Rio de Janeiro (PUC‑Rio), concluído em 2021; Curso Técnico em Informática (FAETEC).",
     "interview_questions": [
-      "Você pode detalhar como estruturou a arquitetura de microsserviços na NexTech Solutions e quais foram os principais desafios de escalabilidade?",
-      "Qual foi sua participação nas decisões de design de UX/UI nos projetos que desenvolveu, e como mede o impacto dessas escolhas na experiência do usuário?",
-      "Como você gerencia custos e segurança ao utilizar serviços AWS em produção, e tem experiência ou plano de migração para GCP?"
+      "Você pode detalhar como foi o processo de integração de microsserviços com Docker e Kubernetes na NexTech e quais foram os principais desafios?",
+      "Como você costuma garantir a qualidade e a cobertura de testes em projetos que envolvem tanto front-end (React/Vue) quanto back-end (Django/Node)?",
+      "Qual a sua experiência com serviços de nuvem além da AWS, especialmente Google Cloud Platform, e como você lida com migrações ou integrações entre diferentes provedores?"
     ],
     "strengths": [
-      "Liderança técnica em projetos full‑stack complexos",
-      "Experiência comprovada com React, Node.js e Django",
-      "Conhecimento sólido em bancos de dados relacionais (PostgreSQL) e NoSQL",
-      "Prática avançada em DevOps (Docker, Kubernetes, AWS)",
-      "Contribuições open source relevantes (1,2k estrelas no GitHub)",
-      "Certificações reconhecidas (Java SE 11, Azure Fundamentals, Scrum Foundation)",
-      "Habilidade de mentoria e organização de workshops para mulheres na TI"
+      "Liderança técnica em projetos de grande porte",
+      "Experiência comprovada em desenvolvimento full stack (React, Vue, Node, Django, Spring Boot)",
+      "Conhecimento avançado em containers e orquestração (Docker, Kubernetes)",
+      "Certificações relevantes (Java SE 11, Azure Fundamentals, Scrum Foundation)",
+      "Contribuições open source reconhecidas (1,2k estrelas no GitHub)",
+      "Boa comunicação e atuação como mentora em iniciativas de diversidade"
     ],
     "areas_for_development": [
-      "Experiência prática com Google Cloud Platform",
-      "Profundidade em ferramentas de visualização de dados como Power BI",
-      "Especialização avançada em Python para data‑engineering ou ciência de dados",
-      "Otimização avançada de consultas SQL e modelagem de dados complexos"
+      "Experiência prática limitada com Google Cloud Platform",
+      "Conhecimento superficial em ferramentas de visualização de dados como Power BI",
+      "Profundidade em SQL avançado e modelagem de dados ainda pode ser ampliada",
+      "Exposição mais limitada a práticas de data‑driven analytics"
     ],
     "important_considerations": [
-      "Verificar validade e escopo das certificações apresentadas",
-      "Analisar portfólio e repositórios GitHub para confirmar qualidade do código e documentação",
-      "Confirmar disponibilidade para trabalho em equipe multidisciplinar e possíveis fusos horários",
-      "Checar nível de fluência em inglês para comunicação com stakeholders internacionais"
+      "Verificar disponibilidade para trabalhar em equipe multidisciplinar (produto, UX, dados)",
+      "Confirmar nível de proficiência em inglês para comunicação internacional (IELTS 7.5)",
+      "Avaliar interesse em aprofundar conhecimentos em GCP e visualização de dados",
+      "Checar expectativa salarial em relação ao nível de senioridade (líder técnico júnior/sênior)"
     ],
-    "final_recommendations": "Candidata apresenta forte alinhamento técnico e comportamental com a vaga de Desenvolvedor(a) Full Stack. Recomenda‑se avançar para entrevista técnica, focando nas áreas de desenvolvimento identificadas (GCP, Power BI) e validar as certificações e portfólio.",
-    "score": 7.2
+    "final_recommendations": "Candidata bem alinhada com a maioria dos requisitos da vaga. Recomenda‑se avançar para entrevista técnica, focando em aprofundar conhecimentos de GCP, SQL avançado e visualização de dados, além de validar a aderência cultural e expectativas de carreira.",
+    "score": 7.4
   },
   {
     "name": "Alex Costa",
     "area": "Desenvolvimento",
-    "summary": "Profissional com 5 anos de experiência em design de interfaces, desenvolvimento front‑end (React, Vue) e integração de soluções de marketing digital, com forte foco em usabilidade e performance, porém com experiência limitada em back‑end, Python e bancos de dados.",
+    "summary": "Profissional multidisciplinar com 5 anos de experiência em design de interfaces, desenvolvimento front‑end (React, Vue, JavaScript) e integração de soluções de marketing digital, buscando ampliar competências em desenvolvimento full stack e arquitetura escalável.",
     "skills": [
       "Figma",
       "Adobe XD",
+      "Photoshop",
+      "Illustrator",
+      "Prototipagem Interativa",
+      "HTML",
+      "CSS",
+      "JavaScript (ES6+)",
       "React.js",
       "Vue.js",
-      "HTML/CSS",
-      "JavaScript (ES6+)",
+      "SASS",
       "Node.js (Express)",
       "Firebase",
-      "Git",
       "Google Analytics",
       "SEO",
       "WordPress",
-      "Shopify"
+      "Shopify",
+      "Mailchimp",
+      "Git",
+      "Webpack",
+      "Jira",
+      "Zeplin",
+      "A/B Testing"
     ],
-    "education": "Bacharelado em Design Digital pela Universidade Federal do Paraná (2016‑2020) com bolsa de inovação em interfaces responsivas; Curso Técnico em Marketing Digital (ITEDE, 2014‑2015).",
+    "education": "Bacharelado em Design Digital pela Universidade Federal do Paraná (2016‑2020) e Curso Técnico em Marketing Digital pelo Instituto de Tecnologia e Design (2014‑2015).",
     "interview_questions": [
-      "Você tem experiência prática com desenvolvimento back‑end em Python ou com bancos de dados relacionais (SQL)? Se não, como pretende adquirir essas competências?",
-      "Pode detalhar algum projeto onde tenha criado APIs ou integrações entre front‑end e back‑end, especialmente usando Node.js ou outras tecnologias server‑side?",
-      "Como você lida com boas práticas de testes automatizados, versionamento avançado e documentação em projetos de software?"
+      "Você pode detalhar algum projeto em que tenha desenvolvido APIs ou backend utilizando Node.js ou outra tecnologia, incluindo desafios e resultados?",
+      "Qual é o seu nível de familiaridade com Python, SQL e Django? Como pretende adquirir ou aprofundar esses conhecimentos para atender às exigências da vaga?",
+      "Como você equilibra suas habilidades de design de UI/UX com as demandas de desenvolvimento full stack em equipes multidisciplinares?",
+      "Você tem experiência com serviços de nuvem (AWS, GCP) ou com práticas de CI/CD? Se não, quais passos está tomando para se capacitar nessas áreas?"
     ],
     "strengths": [
-      "Sólida experiência em design de interfaces e criação de design systems.",
-      "Domínio avançado de React.js e Vue.js para desenvolvimento front‑end.",
-      "Capacidade comprovada de melhorar métricas de engajamento e tráfego orgânico.",
-      "Boa comunicação e trabalho colaborativo com times de marketing e produto.",
-      "Certificações relevantes (Adobe UX, JavaScript, Google Analytics)."
+      "Sólida experiência front‑end com React e Vue.js",
+      "Criação e manutenção de design systems que aumentam a eficiência de desenvolvimento",
+      "Capacidade de trabalhar de forma colaborativa com times de marketing, produto e UX",
+      "Domínio avançado de ferramentas de versionamento (Git) e de workflow ágil (Jira)",
+      "Comunicação fluente em inglês (TOEIC 950) e boa proficiência em espanhol",
+      "Certificações relevantes (Adobe Certified Expert, Professional JavaScript, Google Analytics IQ)"
     ],
     "areas_for_development": [
-      "Ausência de experiência com Python, Django e SQL.",
-      "Conhecimento limitado em arquitetura de back‑end e serviços de nuvem (AWS, GCP).",
-      "Pouca prática com testes automatizados e pipelines de CI/CD.",
-      "Foco principal em design e front‑end, com back‑end leve apenas."
+      "Ausência de experiência prática com Python, SQL e framework Django",
+      "Conhecimento limitado em arquitetura de backend e desenvolvimento de APIs complexas",
+      "Falta de experiência com plataformas de nuvem (AWS, Google Cloud) e práticas de DevOps",
+      "Pouca vivência em testes automatizados e cobertura de código",
+      "Necessidade de aprofundar metodologias ágeis (Scrum/Kanban) no contexto de desenvolvimento full stack"
     ],
     "important_considerations": [
-      "Verificar disponibilidade e motivação para aprofundar conhecimentos em tecnologias back‑end exigidas pela vaga.",
-      "Avaliar se possui portfólio ou projetos open source que demonstrem capacidade full stack.",
-      "Considerar a possibilidade de treinamento interno em Python/Django e cloud como parte da integração."
+      "Verificar portfólio de código (GitHub, projetos open source) para avaliar qualidade e boas práticas de desenvolvimento backend",
+      "Avaliar a capacidade de aprendizado rápido e interesse em se especializar nas tecnologias faltantes (Python, SQL, Django, cloud)",
+      "Considerar a possibilidade de iniciar em um papel mais focado em front‑end/sistema de design, com plano de desenvolvimento para full stack",
+      "Confirmar disponibilidade para treinamentos internos ou cursos externos nas áreas de deficiência"
     ],
-    "final_recommendations": "Candidato apresenta forte perfil de front‑end e design, porém não atende aos requisitos críticos de back‑end (Python, SQL, Django) e cloud. Recomenda‑se encaminhá‑lo para vagas de Front‑End Senior ou UI/UX que aproveitem suas competências, ou considerar um plano de desenvolvimento se houver interesse em treiná‑lo para a posição full stack.",
-    "score": 3.0
+    "final_recommendations": "Recomenda‑se avançar para entrevista técnica, focando em avaliar a profundidade das habilidades back‑end e a disposição para aprendizado em Python, SQL e cloud. Caso a empresa possa oferecer um programa de upskilling, o candidato pode ser considerado para um cargo de Front‑End Senior com transição gradual para Full Stack. Caso contrário, pode ser mais adequado para vagas de UI/UX ou Front‑End.",
+    "score": 3.5
   }
 ]

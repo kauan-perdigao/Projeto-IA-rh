@@ -124,12 +124,6 @@ def save_job_to_csv(data, filename):
   headers = ['title', 'description', 'details']
   file_exists = os.path.exists(filename)
 
-  if file_exists:
-    with open(filename, 'r', newline='', encoding='utf-8') as f:
-      reader = csv.DictReader(f, delimiter=';')
-      if any(all(row.get(header) == data.get(header) for header in headers) for row in reader):
-        return
-
   with open(filename, 'a', newline='', encoding='utf-8') as f:
     writer = csv.DictWriter(f, fieldnames=headers, delimiter=';')
     if not file_exists:

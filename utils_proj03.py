@@ -121,38 +121,20 @@ def show_cv_result(result: dict):
 
 
 def save_job_to_csv(data, filename):
-    headers = ['title', 'description', 'details']
-    file_exists = os.path.exists(filename)
+  headers = ['title', 'description', 'details']
+  file_exists = os.path.exists(filename)
 
-    rows = []
-    if file_exists:
-        with open(filename, 'r', newline='', encoding='utf-8') as f:
-            reader = csv.DictReader(f, delimiter=';')
-            rows = [
-                {header: row.get(header, '') for header in headers}
-                for row in reader
-            ]
+  if file_exists:
+    with open(filename, 'r', newline='', encoding='utf-8') as f:
+      reader = csv.DictReader(f, delimiter=';')
+      if any(all(row.get(header) == data.get(header) for header in headers) for row in reader):
+        return
 
-    unique_rows = []
-    seen = set()
-    for row in rows:
-        key = tuple(row[header] for header in headers)
-        if key not in seen:
-            unique_rows.append(row)
-            seen.add(key)
-
-    new_row = {header: data[header] for header in headers}
-    new_key = tuple(new_row[header] for header in headers)
-    needs_write = not file_exists or len(unique_rows) < len(rows)
-    if new_key not in seen:
-        unique_rows.append(new_row)
-        needs_write = True
-
-    if needs_write:
-        with open(filename, 'w', newline='', encoding='utf-8') as f:
-            writer = csv.DictWriter(f, fieldnames=headers, delimiter=';')
-            writer.writeheader()
-            writer.writerows(unique_rows)
+  with open(filename, 'a', newline='', encoding='utf-8') as f:
+    writer = csv.DictWriter(f, fieldnames=headers, delimiter=';')
+    if not file_exists:
+      writer.writeheader()
+    writer.writerow(data)
 
 
 def load_job(csv_path):
